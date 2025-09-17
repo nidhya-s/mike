@@ -1,0 +1,3 @@
+[submodule "dependencies/gello_software"]
+	path = dependencies/gello_software
+	url = https://github.com/nidhya-s/yam_gello_software.git
